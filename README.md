@@ -1,6 +1,6 @@
-# Sunday & Co. Café — Smritora Showcase
+# Sunday & Co. Café — 
 
-An independent contemporary café website built for **Smritora** using Next.js 16, React 19, TypeScript, and Tailwind CSS v4.
+An independent contemporary café website built for *showcase* using Next.js 16, React 19, TypeScript, and Tailwind CSS v4.
 
 > **Showcase Note:** All brand details, Indiranagar demo address, illustrative INR (`₹`) prices, and table inquiry flow are fictional showcase content. Reservations are inquiry previews and are not automatically confirmed without a backend.
 
